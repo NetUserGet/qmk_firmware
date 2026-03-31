@@ -43,10 +43,21 @@
 /*
  * PWM driver system settings.
  */
-#define SN32_PWM_USE_CT16B1 TRUE
-#define SN32_PWM_NO_RESET TRUE
+// Defaults are correct
 /*
  * USB driver system settings.
+ */
+// Defaults are correct
+/*
+ * SPI driver system settings.
+ */
+// Defaults are correct
+/*
+ * I2C driver system settings.
+ */
+// Defaults are correct
+/*
+ * UART driver system settings.
  */
 // Defaults are correct
 /*

@@ -3,11 +3,9 @@
     "manufacturer": "Redragon",
     "url": "https://redragonshop.com/products/surara-k582",
     "maintainer": "Wallvon",
-    "processor": "SN32F248BF",
-    "bootloader": "sn32-dfu",
     "usb": {
         "vid": "0x0C45",
-        "pid": "0x5004",
+        "pid": "0x50D4",
         "device_version": "1.0.0"
     },
     "features": {
@@ -22,6 +20,7 @@
         "rgb_matrix": true
     },
     "debounce": 10,
+    "development_board": "sn32f240b_shared_matrix",
     "diode_direction": "ROW2COL",
     "matrix_pins": {
         "cols": ["A0","A1","A2","A3","A4","A5","A6","A7","A8","A9","A10","A11","A12","A13","A14","B0","B1","B2","B3","B4","B5"],
@@ -75,9 +74,9 @@
             {"matrix": [0, 11],"flags": 4,"x": 135,"y": 0},
             {"matrix": [0, 12],"flags": 4,"x": 146,"y": 0},
 
-            {"matrix": [0, 13],"flags": 4,"x": 159,"y": 0},
-            {"matrix": [0, 14],"flags": 4,"x": 169,"y": 0},
-            {"matrix": [0, 15],"flags": 4,"x": 180,"y": 0},
+            {"matrix": [0, 14],"flags": 4,"x": 159,"y": 0},
+            {"matrix": [0, 15],"flags": 4,"x": 169,"y": 0},
+            {"matrix": [0, 16],"flags": 4,"x": 180,"y": 0},
 
             {"matrix": [1, 0],"flags": 4,"x": 0,"y": 17},
             {"matrix": [1, 1],"flags": 4,"x": 10,"y": 17},
@@ -204,9 +203,9 @@
                 {"matrix": [0, 11], "x": 13, "y": 0},
                 {"matrix": [0, 12], "x": 14, "y": 0},
 
-                {"matrix": [0, 13], "x": 15.25, "y": 0},
-                {"matrix": [0, 14], "x": 16.25, "y": 0},
-                {"matrix": [0, 15], "x": 17.25, "y": 0},
+                {"matrix": [0, 14], "x": 15.25, "y": 0},
+                {"matrix": [0, 15], "x": 16.25, "y": 0},
+                {"matrix": [0, 16], "x": 17.25, "y": 0},
 
                  {"matrix": [1, 0], "x": 0, "y": 1.5},
                 {"matrix": [1, 1], "x": 1, "y": 1.5},
